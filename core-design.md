@@ -25,3 +25,8 @@
 ## UI
 * html overlay or render with pixie?
 * can we use react from both js and cljs in same system?
+
+## value types
+* vector2
+* int-vector2 for tile coords?
+* grid-shape (for multi-tile game objects) ?
