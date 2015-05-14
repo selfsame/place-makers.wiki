@@ -5,7 +5,7 @@ The map(s) must keep track of:
 1. natural resources
 2. non-destructible elements (such as craters)
 3. user-built walls/floors
-4. user-build objects (such as tool bench, doorways)
+4. user-built objects (such as tool bench, doorways)
 5. walk-able vs non-walk-able areas, including semi-walk-able, such as slow goop vs flat ground.  (must be minimal and fast for pathing)
 6. Seedable
 
@@ -16,21 +16,34 @@ This map is for requirement 5. It is a 1d array of integers from 0 to 9999. It w
 
 Note that this array should be [Uint8Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array) for better performance.
 
+*Sample Code*
 ```js
-var map = new Uint8Array();
-var width = 128;
-var height = 128;
+var Map = function(x, y) {
+  this._tiles = new Uint8Array();
+  this.width = x || 128;
+  this.height = y || 128;
+}
+map.prototype.get = function(x, y) { return this._tiles[x + y * this.width]; }
+map.prototype.set = function(x, y, val) { return this._tiles[x + y * this.width] = val; }
 
-// populate map with random integers 0...9999
-for (var i = 0; i < width * height; i++) {
-  map[i] = Math.floor(Math.random() * 10000);
+// create map
+var m = new Map;
+
+// populate map with random integers 0...255
+for (var i = 0; i < m.width; i++) {
+  for (var j = 0; j < m.height; j++) {
+    m.set(i, j, Math.floor(Math.random() * 255));
+  }
 }
 
-// retrieve coordinates x=64, y=57
-var tile = map[x + y * width];
-
+// retrieve a tile at x=64, y=57
+var tile = m.get(64, 57);
 ```
+
+### 
 # Saving/Loading
+
+
 
 # Graphics
 
