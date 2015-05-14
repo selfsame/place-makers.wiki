@@ -1,3 +1,18 @@
+## typed array test
+
+```clj
+(.-length js/flTyped)
+; 200000
+(time
+  (let [c (.-length js/flTyped)]
+    (loop [i 0]
+        (when (< i c)
+          (aset js/flTyped i (rand-int 128))
+          (recur (inc i))))))
+;"Elapsed time: 158 msecs"
+```
+
+
 ```clj
 (aset js/window "std" ec.standard)
 ```
