@@ -83,7 +83,7 @@ This layer is a 1d array of JSON objects. One JSON tile in this layer might look
     "tile": {
       "type": "rocks",
       "class": "rock02",
-      "rotation: 0
+      "rotation": 0
     }
   },
   "dynamic": {
