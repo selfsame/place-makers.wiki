@@ -138,7 +138,7 @@ componentLayer.prototype.add(x, y, z, comp) { ... }
 ```
 
 ### Graphic Layer
-Should the map components draw themselves, and the map ground tiles will draw themselves as well?
+Should the map components draw themselves, and the map ground tiles will draw themselves as well? Implementation may depend on Pixi.js.
 
 ## Common Layer Fields and Functions
 ```js
