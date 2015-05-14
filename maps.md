@@ -1,5 +1,6 @@
 # Requirements
 
+The map(s) must keep track of:
 1. natural resources
 2. non-destructible elements (such as craters)
 3. user-built walls/floors
