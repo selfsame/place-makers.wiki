@@ -11,8 +11,25 @@ The map(s) must keep track of:
 
 # Format
 
+### Collision Map
+This map is for requirement 5. It is a 1d array of integers. 
 
+Note that this array should be [Uint8Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array) for better performance.
 
+```js
+var map = new Uint8Array();
+var width = 128;
+var height = 128;
+
+// populate map with random integers 0...999
+for (var i = 0; i < width * height; i++) {
+  map[i] = Math.floor(Math.random() * 1000);
+}
+
+// retrieve coordinates x=64, y=57
+var tile = map[x + y * width];
+
+```
 # Saving/Loading
 
 # Graphics
