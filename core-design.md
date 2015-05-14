@@ -19,6 +19,7 @@
 * propose we make blender add-on to render models into appropriate formats
   * auto packs sprite sheets
   * generates json for the sprites and animations
+  * [texturepacker](https://www.codeandweb.com/texturepacker) works really well with pixi
   * We can change resolution or lighting and re-generate all sprites
 * format for 9-patch assets like walls
 
