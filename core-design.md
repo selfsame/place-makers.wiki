@@ -17,5 +17,11 @@
 
 ## Graphics
 * propose we make blender add-on to render models into appropriate formats
+  * auto packs sprite sheets
+  * generates json for the sprites and animations
   * We can change resolution or lighting and re-generate all sprites
 * format for 9-patch assets like walls
+
+## UI
+* html overlay or render with pixie?
+* can we use react from both js and cljs in same system?
