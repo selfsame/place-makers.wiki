@@ -11,12 +11,12 @@ The Map must keep track of:
 6. Seed-able
 
 ## Layers
-The map is divided into layers. Each layer has a different priority and the map will manage these layers.
+The map is divided into layers. Each layer has a different set of responsibility and they're all accessible under the main "Map."
 
-1. Pathing Layer
-2. Ground Layer
-3. Component Layer
-4. Graphic Layer (?)
+1. Pathing Layer `pathing`
+2. Ground Layer `ground`
+3. Component Layer `component`
+4. Graphic Layer (?) `graphic`
 
 ### Pathing Layer
 This layer is for requirement 5. It is a 1d array of integers from 0 to 9999. It will keep track of areas that are highly walkable (0) to areas that are collision (9999). Areas in-between will impede the speed of the entity.
