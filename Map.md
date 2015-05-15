@@ -42,8 +42,8 @@ PathLayer.prototype.set = function(x, y, val) {
 var m = new PathLayer;
 
 // populate layer with random integers 0...255
-for (var i = 0; i < m.width; i++) {
-  for (var j = 0; j < m.height; j++) {
+for (var i = 0; i < m.height; i++) {
+  for (var j = 0; j < m.width; j++) {
     m.set(i, j, Math.floor(Math.random() * 255));
   }
 }
