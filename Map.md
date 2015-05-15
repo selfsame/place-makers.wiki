@@ -91,7 +91,7 @@ This layer is a 1d array of JSON objects. One JSON tile in this layer might look
   }
 }
 ```
-Where `static` is seed-able and unchanging, and `dynamic` can change as the game progresses, and can also store any additional arbitrary properties.
+Where `static` is seed-able and unchanging, and `dynamic` can change as the game progresses, and can also store any additional arbitrary properties. The ground layer is afforded more complexity since it is not under the same speed-sensitive goals of the pathing layer.
 
 ### Component Layer
 
