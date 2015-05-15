@@ -53,7 +53,7 @@ var tile = m.get(64, 57);
 ```
 
 ### Ground Layer
-The ground layer keeps track of unchanging biome data, underlying tile data and . It can track static seed-able properties, and dynamic arbitrary properties.
+The ground layer keeps track of static seed-able properties, and dynamic arbitrary properties.
 
 Soil is an example of a seed-able static property. For soil we can save percentage of clay, sand, and silt:
 ![](http://epidote.wvgs.wvnet.edu/enviro/soil.gif)
