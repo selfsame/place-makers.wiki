@@ -148,6 +148,9 @@ get(x, y);
 set(x, y);
 
 neighbors(x, y);
+getInRect(x, y, w, h);
+getRectNeighbors(x, y, w, h);
+isOutOfBounds(x, y);
 ```
 
 ## Saving/Loading
