@@ -3,12 +3,11 @@
 ## Requirements
 The Map must keep track of:
 
-1. natural resources
+1. natural resources (seedable)
 2. non-destructible elements (such as craters)
 3. user-built walls/floors
 4. user-built objects (such as tool bench, doorways)
 5. walk-able vs non-walk-able areas, including semi-walk-able, such as slow goop vs flat ground. (must be minimal and fast for pathing)
-6. Seed-able
 
 ## Layers
 The map is divided into layers. Each layer has a different set of responsibility and they're all accessible under the main "Map."
