@@ -42,25 +42,28 @@
 
 ```js
 [ec.core]
-dev.html:19 init:joe, 32 years old.
-dev.html:22 0 0
-dev.html:22 -0.24551972234621644 0.35859813587740064
-root
+init:joe, 32 years old.
+0 0
+-0.24551972234621644 0.35859813587740064
+
+
+
+> root
 [5, 6, 7, 8]
-root.actor
+> root.actor
 Object {name: "joe", cljs$core$IPrintWithWriter$: true, cljs$core$IPrintWithWriter$_pr_writer$arity$3: function, _comp_: "actor", _uid_: 5…}
-root[0]
+> root[0]
 5
-root.valueOf()
+> root.valueOf()
 [Object, Number, Object, Number]
-root.age
+> root.age
 Number {cljs$core$IPrintWithWriter$: true, cljs$core$IPrintWithWriter$_pr_writer$arity$3: function, _comp_: "age", _uid_: 6, e: (...)…}
-root.age.e
+> root.age.e
 [5, 6, 7, 8]
-E.destroy(root)
+> E.destroy(root)
 null
-root
+> root
 [5, 6, 7, 8]
-root.valueOf()
+> root.valueOf()
 [null, null, null, null]
 ```
