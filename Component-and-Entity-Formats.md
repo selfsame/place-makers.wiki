@@ -6,9 +6,10 @@ C('position', {
   'y': 1
 })
 
-// an explosive 'mine' entity
-E('mine', {
-  'coords': make('position');
+// an explosive 'mine' component
+C('mine', {
+  'coords': make('position'),
+  'exploded': false
 });
 
 E('minefield', {
@@ -18,9 +19,4 @@ E('minefield', {
     make('mine', { 'coords': make('position', { 'x': 5, 'y': 20 }))
   ]
 });
-
-E('personOther', {
-  'location': make('position', { 'x': 15 })
-});
-
 ```
