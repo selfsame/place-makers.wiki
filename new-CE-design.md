@@ -29,4 +29,6 @@ window.e.bird == window.e[2]
 false
 window.e.bird == window.e[0]
 true
+window.e.age + window.e.age
+66
 ```
