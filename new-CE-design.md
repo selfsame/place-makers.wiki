@@ -1,7 +1,6 @@
 ## demo
 
 ```js
-
     C("pos", {x:0, y:0}, {});
     
     C("age", 32, {});
@@ -15,6 +14,7 @@
            console.log(c.e.pos.x, c.e.pos.y);
        }})
     
+    C("children", [0, 1], {});
     
     C("wander", 2,
       {update: function(c){
@@ -23,14 +23,18 @@
 
 
     makeActor = function(){
-        return E(C.new.actor(), 
-                 C.new.age(),
-                 C.new.pos(), 
-                 C.new.wander());
+        return E(
+            C.new.actor(),
+            C.new.age(),
+            C.new.children(),
+            C.new.wander());
     }
 
-
-    root = makeActor();
+    root = E(
+        makeActor(),
+        makeActor(),
+        makeActor());
+    
 
     E.init(root);
     E.update(root);
@@ -41,29 +45,38 @@
 ## console
 
 ```js
-[ec.core]
-init:joe, 32 years old.
-0 0
--0.24551972234621644 0.35859813587740064
+root.type
+"Entity"
+root.API
+core.cljs:199 UIDAPI
+=======
+uid: protected uid int
+
+EntityAPI
+=======
+type: no doc.
+children:  Array of direct child entities.
+parent:  Parent entity or undefined.
+components:  Array of components.
+recur:  [f] applies f to all children and components.
+add:  [o] mounts a component or entity.
+destroy:  [] destroys this entity and all ancestor components and children.
 
 
+root.children[0]
+ec.core.Ent {data: cljs.core.PersistentArrayMap, cljs$lang$protocol_mask$partition0$: 32768, cljs$lang$protocol_mask$partition1$: 65536, _api_: "UIDAPI↵=======↵uid: protected uid int↵↵EntityAPI↵=…ntity and all ancestor components and children.↵↵", recur: function…}
+root.children[0].components
+[Object, Array[2], Number]
+root.children[0].age
+Number {cljs$core$IPrintWithWriter$: true, cljs$core$IPrintWithWriter$_pr_writer$arity$3: function, _api_: "UIDAPI↵=======↵uid: protected uid int↵↵ComponentAP…pe: no doc.↵parent:  Returns the owning entity.↵↵", _comp_: "age", parent: (...)…}
+root.children[0].age.API
+core.cljs:224 UIDAPI
+=======
+uid: protected uid int
 
-> root
-[5, 6, 7, 8]
-> root.actor
-Object {name: "joe", cljs$core$IPrintWithWriter$: true, cljs$core$IPrintWithWriter$_pr_writer$arity$3: function, _comp_: "actor", _uid_: 5…}
-> root[0]
-5
-> root.valueOf()
-[Object, Number, Object, Number]
-> root.age
-Number {cljs$core$IPrintWithWriter$: true, cljs$core$IPrintWithWriter$_pr_writer$arity$3: function, _comp_: "age", _uid_: 6, e: (...)…}
-> root.age.e
-[5, 6, 7, 8]
-> E.destroy(root)
-null
-> root
-[5, 6, 7, 8]
-> root.valueOf()
-[null, null, null, null]
+ComponentAPI
+=======
+type: no doc.
+parent:  Returns the owning entity.
+
 ```
