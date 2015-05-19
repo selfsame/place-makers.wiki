@@ -1,3 +1,41 @@
+
+```js
+i {position: i, scale: i, pivot: i, rotation: 0, alpha: 1…}
+_bounds: i
+_cacheAsBitmap: false
+_cachedObject: null
+_cr: 1
+_currentBounds: null
+_mask: null
+_sr: 0
+alpha: 1
+cacheAsBitmap: (...)
+children: Array[0]
+filterArea: null
+filters: (...)
+height: (...)
+mask: (...)
+parent: ec.core.Ent
+pivot: i
+position: i
+renderable: true
+rotation: 0
+scale: i
+visible: true
+width: (...)
+worldAlpha: 1
+worldTransform: i
+worldVisible: (...)
+x: (...)
+y: (...)
+__proto__: i
+```
+
+
+
+
+
+
 ## typed array test
 
 ```clj
