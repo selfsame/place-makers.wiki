@@ -1,4 +1,7 @@
 
+* atlas.json uses paths relative to the file.  "assets/place.json", "place/ball.png"
+
+
 ```js
 i {position: i, scale: i, pivot: i, rotation: 0, alpha: 1…}
 _bounds: i
