@@ -1,5 +1,5 @@
 
-* atlas.json uses paths relative to the file.  "assets/place.json", "place/ball.png"
+* atlas.json uses paths relative to the file.  "place/ball.png" in .json,  fromImage("assets/place/ball.png"), 
 
 
 ```js
